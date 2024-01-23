@@ -91,7 +91,7 @@ If your machine card has a "Machine Status: Created " and the dashboard button i
 
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/60c341d8-6df8-449d-9d18-661169a8dde0)
 
-**## log**
+**## LOG**
 Since each machine has different specifications, we cannot guarantee that each machine will work perfectly and maintain a high workload. A correct running example should look like this. If after an hour you don't see any completed or steps in the log . We recommend that you clean up your instance and rent another instance. If it doesn't work for you after a few tries, please open a ticket in Discord.
 
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/c30fcfb3-e7c8-4197-bcc9-a12d3e154fc7)
@@ -134,15 +134,18 @@ Here is a brief tutorial on how to set up Windows for CAR(E)ing. Since each user
 
 [Complete requirements and restrictions can be found here](https://foldingathome.org/support/faq/installation-guides/windows/requirements/?lng=en).
 
-
 **## Fold Client**
 First, you need to download the FAH client from Folding@Home [here](https://foldingathome.org/start-folding/?lng=en).
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/899ecf00-81c1-463c-a70c-c1f49b227831)
 
 After downloading, run the installer and follow the recommended instructions:
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/756c071b-b1d1-4cc5-a9b4-3f2c01ad6cfe)
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/6e858c84-238e-4e39-9897-92d6de94ab90)
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/43f2896c-1b88-4512-9568-785e32f64683)
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/15b43fef-38f0-444d-9361-08a49708ac6c)
 
 After successfully installing the client, you should be redirected to the dashboard. Check Set identity and click Start folding .
@@ -150,6 +153,7 @@ After successfully installing the client, you should be redirected to the dashbo
 
 Under "Name" enter your wallet address ( must be a valid Solana address ) and under "Team Number" enter 1065248. Then click Save .
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/9627fc43-579e-4959-8a11-cd35a71f3316)
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/91f7f700-49ab-4e49-85b6-fdd54f1efeff)
 
 If you entered it correctly, you should be prompted to the main dashboard where you can see your wallet address, team number, and Solinscription.
@@ -160,7 +164,9 @@ Assuming your GPU is supported and its drivers meet customer requirements, your 
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/adc6be3f-cde5-4193-9d67-21ee3ce47479)
 
 Depending on your personal preference, you can adjust power consumption, when to fold, and whether you want to stop folding.
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/71489ff3-76c2-419a-ba42-7d5e0d87f2a3)
 
-Note that closing the browser will not stop folding, if you want to stop folding completely, go to the system tray, right-click on the Folding@Home client, and click Exit .
+Note that closing the browser will not stop folding, if you want to stop folding completely, go to the system tray, right-click on the Folding@Home client, and click Exit.
+
 ![image](https://github.com/airdrophangout/CarePOW/assets/90504513/74570399-9324-4794-8349-48c68a128a11)
